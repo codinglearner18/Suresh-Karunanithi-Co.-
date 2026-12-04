@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+.vscode/
+# Keep private business documents out of the public repository
+private/
+resumes/
